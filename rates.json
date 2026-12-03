@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
-  "fetched": "2026-12-02T14:00:20.457Z",
+  "date": "2026-12-03",
+  "fetched": "2026-12-03T18:21:48.779Z",
   "source": "European Central Bank daily reference rates",
   "note": "AED derived from EUR/USD via the dirham's 3.6725 peg to the dollar; the ECB does not publish AED.",
   "eur": {
-    "RON": 5.343,
-    "AED": 4.0056
+    "RON": 5.342,
+    "AED": 3.9762
   }
 }
